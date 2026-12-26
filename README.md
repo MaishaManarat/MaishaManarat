@@ -3,7 +3,7 @@
 - 🌱 Currently learning about cybersecurity, particularly focusing on offensive security 
 - 💞️ Looking to collaborate on ... research in Offensive Security
 - 📝 My security write-ups are here: https://medium.com/@maishamanarat
-- 📫 How to reach me ... dm me on LinkedIn (https://www.linkedin.com/in/maisha-manarat-a26968147/) or email me (maisha[dot]outside[at]gmail[dot]com).
+- 📫 How to reach me ... dm me on LinkedIn (maisha-manarat-a26968147) or Twitter (@manarat211163).
 - P.S.: I DO NOT HAVE ANY OTHER SOCIAL MEDIA
 
 <!---
